@@ -57,8 +57,8 @@
 
   <main>
     <div class="cards">
-      <!-- ใส่ลิงก์ระบบยืม-คืนตรง href เมื่อระบบพร้อม -->
-      <a class="card" href="#" id="linkBorrow">
+      <!-- ระบบยืม-คืนครุภัณฑ์ (repo AVBorrow) -->
+      <a class="card" href="https://xezaaremix.github.io/AVBorrow/" id="linkBorrow">
         <div class="card-top">
           <div class="icon"><i class="bi bi-projector"></i></div>
           <h2>ระบบยืม-คืน ครุภัณฑ์<br>โสตทัศนูปกรณ์</h2>
@@ -87,11 +87,5 @@
     ผู้พัฒนาระบบ: นายอริย์ธัช วศินโรจนโภคิน (9C) &nbsp;|&nbsp; Copyright &copy; 2026
   </footer>
 
-  <script>
-    // ระบบยืม-คืนยังไม่มีลิงก์: แจ้งแทนการเปิดหน้าว่าง
-    document.getElementById('linkBorrow').addEventListener('click', e => {
-      if (e.currentTarget.getAttribute('href') === '#') { e.preventDefault(); alert('ระบบยืม-คืน ครุภัณฑ์โสตทัศนูปกรณ์ กำลังพัฒนา'); }
-    });
-  </script>
 </body>
 </html>
